@@ -23,5 +23,3 @@ Chạy các file theo thứ tự sau để đảm bảo dữ liệu được x�
 ## Lưu ý
 - Đảm bảo dữ liệu đầu vào được chuẩn bị trước khi chạy.
 - Kiểm tra các đường dẫn file và tham số trong code nếu cần điều chỉnh.
-
-## Cấu hình tham số và đường dẫn
